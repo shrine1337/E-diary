@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Журнал успеваемости</title>
+    <link rel="icon" href="./assets/logo.jpg">
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+    <div class="container">
+        <header class="top-bar">
+            <h1>Электронный дневник</h1>
+            <div class="controls">
+                <input type="text" id="newSubjectInput" placeholder="Название нового предмета">
+                <button id="addSubjectBtn">+ Добавить предмет</button>
+                <button id="resetBtn" class="reset-btn">Сбросить</button>
+            </div>
+        </header>
+
+        <div class="cards-grid" id="subjectsGrid"></div>
+    </div>
+
+    <script src="./src/main.js"></script>
+</body>
+</html>
